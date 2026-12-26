@@ -1,0 +1,40 @@
+{
+  "volgorde": 2,
+  "soort": "natuur",
+  "foto": "ardennen-wandeling",
+  "blokfotos": [
+    "grauwe-klauwier"
+  ],
+  "nl": {
+    "titel": "De Ardennen: Meer dan alleen de Hoge Venen",
+    "label": "De Ardennen",
+    "intro": [
+      "Naast de Hoge Venen hebben de Belgische Ardennen nog veel meer te bieden. Neem bijvoorbeeld de Gaume, gelegen in het uiterste zuiden van België. Dankzij het milde microklimaat voelt deze streek bijna mediterraan aan, met uitgestrekte loofbossen, schilderachtige valleien en charmante dorpjes. Niet voor niets wordt de Gaume soms ‘La Petite Provence Belge’ genoemd."
+    ],
+    "blokken": [
+      {
+        "titel": "Ontdek de Gaume",
+        "tekst": [
+          "De regio herbergt een indrukwekkende biodiversiteit. Hier maak je kans om zeldzame insecten en bijzondere vogelsoorten te spotten. De Grauwe Klauwier en Wielewaal zijn hier vaste bewoners, en met wat geluk kom je zelfs een Bijeneter, Roodkopklauwier of Hop tegen, die af en toe in de streek worden waargenomen.<br/> Kortom, de Gaume is een verborgen parel in België en absoluut een bezoek waard!"
+        ]
+      }
+    ],
+    "kort": "Naast de Hoge Venen hebben de Belgische Ardennen nog veel meer te…"
+  },
+  "en": {
+    "titel": "The Ardennes & Gaume — Belgium’s Hidden Gem",
+    "label": "The Ardennes",
+    "intro": [
+      "Beyond the High Fens lies the Gaume, often called “La Petite Provence Belge.” With its mild climate, deciduous forests, and valleys, it supports remarkable biodiversity."
+    ],
+    "blokken": [
+      {
+        "titel": "Discover the Gaume",
+        "tekst": [
+          "Expect species such as Red-backed Shrike, Golden Oriole, and occasional visitors like Bee-eater, Hoopoe, and Woodchat Shrike.<br/> In short, the Gaume is a hidden gem in Belgium and absolutely worth a visit!"
+        ]
+      }
+    ],
+    "kort": "Besides the High Fens, the Belgian Ardennes have much more to offer…"
+  }
+}

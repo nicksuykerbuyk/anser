@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teksten, omschrijving, taalPaden } from '../../lib/teksten';
+import type { Lang } from '../../i18n';
+import Hero from '../../components/Hero.astro';
+import Duo from '../../components/Duo.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+const [hero, vogels, vleermuizen, insecten, water] = teksten('ecologisch-onderzoek-en-advies', lang);
+---
+
+<BaseLayout title={hero.titel} description={omschrijving(hero.tekst[0])} lang={lang}>
+  <Hero blok={hero} beeld="nachtzwaluwen-ringen" lang={lang} positie="50% 35%" />
+  <section class="section">
+    <div class="container stapel stapel--ruim">
+      <Duo blok={vogels} fotos={['warmtebeeldcamera', 'ringwerk', 'telwerk-haven']} lang={lang} />
+      <Duo blok={vleermuizen} fotos={['batdetector', 'baardvleermuis', 'vleermuizen-analyse']} lang={lang} omgekeerd />
+      <Duo blok={insecten} fotos={['boomval', 'zwartsprietdikkopje', 'malaiseval']} lang={lang} />
+      <Duo blok={water} fotos={['salamanders']} lang={lang} omgekeerd ratio="1 / 1" />
+    </div>
+  </section>
+</BaseLayout>

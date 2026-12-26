@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teksten, taalPaden } from '../../lib/teksten';
+import type { Lang } from '../../i18n';
+import Hero from '../../components/Hero.astro';
+import Duo from '../../components/Duo.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+const [hero, tom, band, gids, bedrijf, advies] = teksten('home', lang);
+---
+
+<BaseLayout title={hero.titel} lang={lang}>
+  <Hero blok={hero} beeld="lamsoor-zonsondergang" soort="home" lang={lang} positie="50% 70%" />
+  <section class="section"><div class="container"><Duo blok={tom} fotos={['tom-goossens']} lang={lang} /></div></section>
+  <Hero blok={band} beeld="bos" soort="band" lang={lang} positie="50% 60%" />
+  <section class="section">
+    <div class="container stapel">
+      <Duo blok={gids} fotos={['natuuruitstap', 'nachtvlinderen', 'hoge-venen-weekend']} lang={lang} kader omgekeerd />
+      <Duo blok={bedrijf} fotos={['hoge-venen-sneeuw', 'zwin-groep', 'roodborsttapuit']} lang={lang} kader />
+    </div>
+  </section>
+  <Hero blok={advies} beeld="anser-advies" soort="band" lang={lang} pijl />
+</BaseLayout>

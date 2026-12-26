@@ -1,0 +1,61 @@
+---
+/** Titel met knop en daaronder de uitstappen als kaarten. */
+import { Picture } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import Knoppen from './Knoppen.astro';
+import { foto, type FotoNaam } from '../lib/fotos';
+import type { Blok } from '../lib/teksten';
+import { localePath, type Lang } from '../i18n';
+
+interface Props { blok: Blok; soort: 'natuur' | 'bedrijf'; lang: Lang; alt?: boolean; id?: string }
+const { blok, soort, lang, alt = false, id } = Astro.props;
+const items = (await getCollection('uitstappen', (u) => u.data.soort === soort)).sort((a, b) => a.data.volgorde - b.data.volgorde);
+---
+
+<section class:list={['section', { 'section--alt': alt }]} id={id}>
+  <div class="container">
+    <div class="raster__kop">
+      <div class="raster__intro">
+        <h2>{blok.titel}</h2>
+        {blok.tekst.map((t) => <p set:html={t} />)}
+      </div>
+      <Knoppen knoppen={blok.knoppen} lang={lang} />
+    </div>
+    <ul class="raster">
+      {items.map(({ id: slug, data }) => {
+        const f = foto(data.foto as FotoNaam);
+        return (
+          <li class="kaart">
+            <div class="kaart__beeld">
+              <Picture src={f.src} alt={f.alt[lang]} formats={['avif', 'webp']} widths={[400, 800]} sizes="(max-width: 640px) 90vw, (max-width: 1000px) 45vw, 410px" loading="lazy" />
+              <span class="kaart__label">{data[lang].label}</span>
+            </div>
+            <div class="kaart__tekst">
+              <h3><a href={localePath(`/uitstap/${slug}/`, lang)}>{data[lang].titel}</a></h3>
+              <p>{data[lang].kort}</p>
+            </div>
+          </li>
+        );
+      })}
+    </ul>
+  </div>
+</section>
+
+<style>
+  .raster__kop { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: var(--space-m); margin-bottom: var(--space-xl); }
+  .raster__intro { display: grid; gap: var(--space-m); max-width: 41rem; }
+  .raster__intro h2 { font-size: var(--text-xxl); }
+  .raster { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: clamp(1.5rem, 4vw, 3.75rem) var(--space-m); }
+  .kaart { --rand: 13.5px; position: relative; padding: var(--rand); background: var(--color-tint); border-radius: calc(var(--radius-m) + 4px); transition: box-shadow 0.2s; }
+  .kaart:hover { box-shadow: var(--shadow-m); }
+  .kaart__beeld { position: relative; overflow: hidden; border-radius: var(--radius-m); aspect-ratio: 1.42; }
+  .kaart__beeld :global(img) { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s; }
+  .kaart__beeld :global(picture) { display: block; height: 100%; }
+  .kaart:hover .kaart__beeld :global(img) { transform: scale(1.03); }
+  .kaart__label { position: absolute; top: 14px; left: 14px; background: var(--color-primary); color: var(--color-primary-contrast); font-size: var(--text-s); line-height: 1.2; padding: 0.85em 0.9em; border-radius: var(--radius-button); }
+  .kaart__tekst { display: grid; gap: var(--space-s); padding: var(--space-m) var(--space-s) var(--space-m); text-align: center; }
+  .kaart__tekst p { max-width: 21em; margin-inline: auto; text-wrap: balance; }
+  .kaart a { color: inherit; text-decoration: none; }
+  .kaart a::after { content: ''; position: absolute; inset: 0; border-radius: inherit; }
+  .kaart:has(a:focus-visible) { outline: 3px solid var(--color-accent); outline-offset: 3px; }
+</style>

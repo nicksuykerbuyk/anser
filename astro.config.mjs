@@ -19,6 +19,7 @@ export default defineConfig({
   adapter: cloudflare({ imageService: 'compile' }),
   integrations: [
     sitemap({
+      i18n: { defaultLocale: 'nl', locales: { nl: 'nl-BE', en: 'en' } },
       filter: (page) => !['/bedankt/', '/privacy/', '/404/'].some((p) => page.endsWith(p)),
     }),
   ],

@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teksten, omschrijving, taalPaden } from '../../lib/teksten';
+import type { Lang } from '../../i18n';
+import Hero from '../../components/Hero.astro';
+import Duo from '../../components/Duo.astro';
+import UitstapRaster from '../../components/UitstapRaster.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+const [hero, ochtend, middag, avond, toppers] = teksten('voor-bedrijven', lang);
+---
+
+<BaseLayout title={hero.titel} description={omschrijving(hero.tekst[0])} lang={lang}>
+  <Hero blok={hero} beeld="brandganzen" lang={lang} />
+  <section class="section">
+    <div class="container stapel">
+      <Duo blok={ochtend} fotos={['zwin-zonsopgang', 'hoge-venen-vlakte', 'zwin-engels-gras']} lang={lang} kader omgekeerd pijl />
+      <Duo blok={middag} fotos={['hoge-venen-winterbos', 'zwarte-specht', 'texel-bank']} lang={lang} kader pijl />
+      <Duo blok={avond} fotos={['nachtzwaluw-roepend', 'bosuil', 'zonsondergang-weide']} lang={lang} kader omgekeerd pijl />
+    </div>
+  </section>
+  <UitstapRaster blok={toppers} soort="bedrijf" lang={lang} alt id="mogelijkheden" />
+</BaseLayout>

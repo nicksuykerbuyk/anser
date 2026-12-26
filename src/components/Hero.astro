@@ -1,0 +1,42 @@
+---
+/** Donkere fotobanner met titel, tekst en knoppen. Als paginakop (h1) of als tussenband. */
+import { Picture } from 'astro:assets';
+import Knoppen from './Knoppen.astro';
+import { foto, type FotoNaam } from '../lib/fotos';
+import type { Blok } from '../lib/teksten';
+import type { Lang } from '../i18n';
+
+interface Props { blok: Blok; beeld: FotoNaam; lang: Lang; soort?: 'home' | 'pagina' | 'band'; positie?: string; pijl?: boolean }
+const { blok, beeld, lang, soort = 'pagina', positie = '50% 50%', pijl = false } = Astro.props;
+const f = foto(beeld);
+const Kop = soort === 'band' ? 'h2' : 'h1';
+---
+
+<section class:list={['hero', `hero--${soort}`]}>
+  <Picture src={f.src} alt="" formats={['avif', 'webp']} widths={[480, 800, 1200, 1600, 2400]} sizes="100vw"
+    loading={soort === 'band' ? 'lazy' : 'eager'} fetchpriority={soort === 'band' ? 'auto' : 'high'} class="hero__foto" style={`object-position: ${positie}`} />
+  <div class="container hero__inhoud">
+    <Kop class="hero__titel" set:html={blok.titel.replace('Goossens: ', 'Goossens:<br />')} />
+    {blok.tekst.map((t) => <p class="hero__tekst" set:html={t} />)}
+    <Knoppen knoppen={blok.knoppen} lang={lang} pijl={pijl} />
+  </div>
+</section>
+
+<style>
+  .hero { position: relative; isolation: isolate; overflow: hidden; display: grid; align-items: center; color: var(--color-bg); background: var(--color-text); border-radius: 0 0 var(--radius-m) var(--radius-m); padding-block: clamp(4rem, 3rem + 3.5vw, 6.35rem); }
+  .hero--home { min-height: clamp(30rem, 53vw, 47.6rem); }
+  .hero--pagina { padding-bottom: clamp(5rem, 3.5rem + 5.5vw, 9.5rem); }
+  .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--overlay); }
+  .hero :global(picture) { position: absolute; inset: 0; z-index: -2; }
+  .hero :global(.hero__foto) { width: 100%; height: 100%; object-fit: cover; }
+  .hero__inhoud { display: grid; justify-items: center; gap: var(--space-m); text-align: center; }
+  .hero__titel { font-size: var(--text-hero); max-width: 16em; }
+  .hero--band .hero__titel { font-size: var(--text-xl); }
+  .hero__tekst { max-width: 38em; }
+  .hero :global(.knoppen) { justify-content: center; }
+  @media (max-width: 600px) {
+    .hero__inhoud { justify-items: start; text-align: left; }
+    .hero :global(.knoppen) { justify-content: start; width: 100%; gap: var(--space-s); }
+    .hero--home :global(.btn), .hero--pagina :global(.btn) { width: 100%; }
+  }
+</style>

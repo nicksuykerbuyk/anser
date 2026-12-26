@@ -1,0 +1,13 @@
+---
+import { ui, type Lang } from '../../i18n';
+import { taalPaden } from '../../lib/teksten';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PrivacyContent from '../../components/privacy/PrivacyContent.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+---
+
+<BaseLayout title={ui[lang].footer.privacy} lang={lang} noindex>
+  <PrivacyContent lang={lang} />
+</BaseLayout>

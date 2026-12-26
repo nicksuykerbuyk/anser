@@ -1,0 +1,40 @@
+{
+  "volgorde": 4,
+  "soort": "natuur",
+  "foto": "kalmthoutse-heide",
+  "blokfotos": [
+    "kalmthoutse-heide-uitkijk"
+  ],
+  "nl": {
+    "titel": "Heides van de Kempen: Een thuis voor specifieke soorten",
+    "label": "De Kempen",
+    "intro": [
+      "De Kempen strekken zich uit over het noorden van de provincies Antwerpen en Limburg en herbergen een bijzonder landschap met uitgestrekte heidevelden, zandgronden en bossen. Dit unieke biotoop biedt een thuis aan een aantal karakteristieke vogelsoorten."
+    ],
+    "blokken": [
+      {
+        "titel": "De Kempen",
+        "tekst": [
+          "In deze regio maak je kans om de Kuifmees, Boomleeuwerik, Havik, Wespendief en Zwarte Specht te spotten, samen met vele andere bijzondere soorten. De afwisseling van open heide, naaldbossen en vennen maakt de Kempen tot een paradijs voor natuurliefhebbers en vogelaars."
+        ]
+      }
+    ],
+    "kort": "De Kempen strekken zich uit over het noorden van de provincies Antwerpen…"
+  },
+  "en": {
+    "titel": "Campine Heathlands — Specialized Habitats",
+    "label": "The Campine region",
+    "intro": [
+      "The Campine region is defined by heathlands, sandy soils, forests, and wetlands."
+    ],
+    "blokken": [
+      {
+        "titel": "The Campine region",
+        "tekst": [
+          "This habitat supports characteristic species such as Crested Tit, Wood Lark, Honey Buzzard, Goshawk, and Black Woodpecker."
+        ]
+      }
+    ],
+    "kort": "The Kempen stretch across the northern parts of the provinces of Antwerp…"
+  }
+}

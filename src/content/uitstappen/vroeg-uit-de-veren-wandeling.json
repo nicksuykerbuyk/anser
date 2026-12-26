@@ -1,0 +1,65 @@
+{
+  "volgorde": 7,
+  "soort": "bedrijf",
+  "foto": "vroeg-uit-de-veren",
+  "blokfotos": [
+    "ochtendstond-heide",
+    "ochtendstond-mist"
+  ],
+  "nl": {
+    "titel": "Vroeg uit de veren wandeling",
+    "label": "Half april - half augustus",
+    "intro": [
+      "Vandaag brengen we het spreekwoord ‘Ochtendstond heeft goud in de mond’ tot leven. We trekken er vroeg op uit om de magie van een vroege ochtend in de natuur te beleven. Dit unieke moment van de dag biedt rust, sereniteit en een spectaculair ochtendconcert van vogels. Het is een kunst om uit de kakofonie van vogelzang specifieke soorten te herkennen. De beperkte menselijke activiteit en de helderheid van geluid zorgen voor een bijzondere sfeer."
+    ],
+    "blokken": [
+      {
+        "titel": "Programma",
+        "tekst": [
+          "<strong>Samenkomst | 06:00</strong><br/> We verzamelen op een afgesproken locatie waar jullie kennismaken met de natuurgids. Van hieruit beginnen we onze ontdekkingstocht.",
+          "<strong>Wandeling | 06:15 – 09:30</strong><br/> Tijdens de wandeling genieten we van het gratis ochtendconcert, verzorgd door een diversiteit aan zangvogels. We proberen de muzikanten te herkennen en hopen de meesterzanger van het bos, de Nachtegaal, in volle glorie te horen.",
+          "<strong>Ontbijt | 09:30 – 11:00</strong><br/> Na de verkwikkende wandeling versterken we de innerlijke mens met een heerlijk ontbijt of brunch."
+        ]
+      },
+      {
+        "titel": "Belangrijk",
+        "tekst": [],
+        "lijst": [
+          "<strong>Schoeisel: </strong>Draag stevig schoeisel, want we wandelen op oneffen terrein.",
+          "<strong>Kleding: </strong>Pas je kleding aan op het weer. Voorjaarsmorgens kunnen fris zijn, maar warmen vaak snel op. Kleed je in laagjes voor optimaal comfort.",
+          "<strong>Verrekijker: </strong>Vergeet je verrekijker niet; deze komt zeker van pas!",
+          "<strong>Muggen:</strong> Op een zomerochtend in de natuur kun je te maken krijgen met kleine gevleugelde vriendjes, dus breng eventueel een muggenwerend middel mee. Wij raden echter een lichte, lange broek en hemd met lange mouwen aan."
+        ]
+      }
+    ],
+    "kort": "Vandaag brengen we het spreekwoord ‘Ochtendstond heeft goud in de mond’ tot…"
+  },
+  "en": {
+    "titel": "Early Morning Walk",
+    "label": "Mid-April to Mid-August",
+    "intro": [
+      "Experience the magic of dawn, bird song at its peak, and a peaceful start to the day — finishing with breakfast or brunch."
+    ],
+    "blokken": [
+      {
+        "titel": "Schedule",
+        "tekst": [
+          "<strong>Gathering | 06:00 h</strong><br/> We meet at an agreed-upon location, where you will be introduced to the nature guide. From there, we begin our discovery tour.",
+          "<strong>Walk | 06:15 h – 09:30 h</strong><br/> During the walk, we enjoy the free morning concert, performed by a variety of songbirds. We try to identify the musicians and hope to hear the forest’s master singer, the Nightingale, in all its glory.",
+          "<strong>Breakfast | 09:30 h – 11:00 h</strong><br/> After the refreshing walk, we nourish the body with a delicious breakfast or brunch."
+        ]
+      },
+      {
+        "titel": "Important",
+        "tekst": [],
+        "lijst": [
+          "<strong>Shoes: </strong>Wear sturdy shoes, as we will be walking over uneven terrain.",
+          "<strong>Clothes: </strong>Adjust your clothing to the weather. Spring mornings can be chilly but often warm up quickly. Dress in layers for maximum comfort.",
+          "<strong>Binoculars: </strong>Don’t forget your binoculars; they will definitely come in handy!",
+          "<strong>Mosquitoes:</strong> On a summer morning in nature, you may encounter some tiny winged friends, so consider bringing insect repellent. We also recommend wearing lightweight long pants and a long-sleeved shirt."
+        ]
+      }
+    ],
+    "kort": "Today we bring the proverb “The early bird catches the worm” to…"
+  }
+}

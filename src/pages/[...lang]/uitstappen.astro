@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teksten, omschrijving, taalPaden } from '../../lib/teksten';
+import type { Lang } from '../../i18n';
+import Hero from '../../components/Hero.astro';
+import UitstapRaster from '../../components/UitstapRaster.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+const [hero, tocht, bedrijf] = teksten('uitstappen', lang);
+---
+
+<BaseLayout title={hero.titel} description={omschrijving(hero.tekst[0])} lang={lang}>
+  <Hero blok={hero} beeld="zwin-panorama" lang={lang} />
+  <UitstapRaster blok={tocht} soort="natuur" lang={lang} />
+  <UitstapRaster blok={bedrijf} soort="bedrijf" lang={lang} alt />
+</BaseLayout>

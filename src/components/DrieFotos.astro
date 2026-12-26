@@ -1,0 +1,26 @@
+---
+/** Drie foto's: één hoge en twee ernaast. */
+import { Picture } from 'astro:assets';
+import { foto, type FotoNaam } from '../lib/fotos';
+import type { Lang } from '../i18n';
+interface Props { fotos: FotoNaam[]; lang: Lang }
+const { fotos, lang } = Astro.props;
+---
+
+<div class="drie">
+  {fotos.map((n) => (
+    <Picture src={foto(n).src} alt={foto(n).alt[lang]} formats={['avif', 'webp']} widths={[360, 600, 900]} sizes="(max-width: 900px) 92vw, 380px" loading="lazy" />
+  ))}
+</div>
+
+<style>
+  .drie { display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 10px; aspect-ratio: 4 / 3; }
+  .drie :global(picture) { min-height: 0; min-width: 0; }
+  .drie :global(picture:first-child) { grid-row: span 2; }
+  .drie :global(img) { width: 100%; height: 100%; object-fit: cover; border-radius: var(--radius-m); }
+  @media (max-width: 600px) {
+    .drie { aspect-ratio: auto; grid-template-rows: auto; }
+    .drie :global(picture) { aspect-ratio: 4 / 3; }
+    .drie :global(picture:first-child) { grid-row: auto; grid-column: span 2; }
+  }
+</style>

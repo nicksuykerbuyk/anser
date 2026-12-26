@@ -1,0 +1,24 @@
+{
+  "volgorde": 1,
+  "soort": "natuur",
+  "foto": "texel-vuurtoren",
+  "blokfotos": [],
+  "nl": {
+    "titel": "Texel: een topbestemming voor natuur en vogels",
+    "label": "Texel",
+    "intro": [
+      "Texel is een prachtig eiland voor natuurbeleving en vogels kijken. Vooral tijdens de vogeltrek in het voor- en najaar werkt het eiland als een magneet op vogels. De diverse natuurgebieden, de uitstekende infrastructuur voor natuurbeleving en de goede bereikbaarheid maken Texel tot een absolute topbestemming voor natuurliefhebbers en vogelaars."
+    ],
+    "blokken": [],
+    "kort": "Texel is een prachtig eiland voor natuurbeleving en vogels kijken. Vooral tijdens…"
+  },
+  "en": {
+    "titel": "Texel — A Premier Birding Destination",
+    "label": "Texel",
+    "intro": [
+      "Texel is one of Europe’s finest birding islands, especially during migration. Excellent infrastructure, accessibility, and diverse habitats make this site a top destination for nature lovers."
+    ],
+    "blokken": [],
+    "kort": "Texel is a beautiful island for experiencing nature and birdwatching, especially during the migration seasons."
+  }
+}

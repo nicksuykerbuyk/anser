@@ -1,0 +1,377 @@
+{
+  "home": [
+    {
+      "titel": "Tom Goossens: Nature and Birds guide",
+      "tekst": [
+        "Attending a guided tour in your natural surroundings opens up an entirely new world. You’ll be amazed at what there is to experience all around us."
+      ],
+      "knoppen": [
+        {
+          "label": "Possibilities",
+          "href": "/uitstappen/"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Tom Goossens",
+      "tekst": [
+        "After 24 years in the event industry, I decided to turn my lifelong passion and academic background into my profession."
+      ],
+      "knoppen": [
+        {
+          "label": "More about Tom",
+          "href": "/over-mij/"
+        }
+      ],
+      "label": "Who is Anser?"
+    },
+    {
+      "titel": "Endless Possibilities",
+      "tekst": [
+        "Share your ideas and wishes with us. Together, we’ll explore how to turn them into a unique and meaningful nature experience."
+      ],
+      "knoppen": [
+        {
+          "label": "Need inspiration?",
+          "href": "/uitstappen/"
+        }
+      ]
+    },
+    {
+      "titel": "Nature and Birds guide",
+      "tekst": [
+        "Planning a birdwatching trip with family or friends? Want to explore a specific area in depth? Hire me as your private guide and transform your birding excursion into an unforgettable experience."
+      ],
+      "knoppen": [
+        {
+          "label": "Read more",
+          "href": "/natuur-en-vogelgids/"
+        }
+      ],
+      "label": "Bird guide Belgium"
+    },
+    {
+      "titel": "Corporate Experiences in Nature",
+      "tekst": [
+        "A corporate outing in your natural environment offers the perfect balance of inspiration, relaxation, and connection — whether with employees, colleagues, clients, or partners. Nature always delivers something special."
+      ],
+      "knoppen": [
+        {
+          "label": "Read more",
+          "href": "/voor-bedrijven/"
+        }
+      ],
+      "label": "For companies"
+    },
+    {
+      "titel": "Research & Consultancy",
+      "tekst": [
+        "With years of experience and in-depth ecological knowledge, we support governments and research institutions in the development and execution of ecological projects."
+      ],
+      "knoppen": [
+        {
+          "label": "Research & Consultancy",
+          "href": "/ecologisch-onderzoek-en-advies/"
+        }
+      ]
+    }
+  ],
+  "over-mij": [
+    {
+      "titel": "About me",
+      "tekst": [
+        "At the age of six, I saw a Crested Tit for the very first time — a single moment that changed everything. From that day on, birds were no longer just an interest; they became an essential part of my life. They inspired me to explore, understand, and share nature with others."
+      ],
+      "knoppen": [
+        {
+          "label": "Possibilities",
+          "href": "/uitstappen/"
+        },
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "How Nature Shaped My Life",
+      "tekst": [
+        "As a child, I was fascinated by the moon and the stars. My father gave me a pair of binoculars, but they turned out to be much better suited for watching birds in our garden. When a Crested Tit appeared in my view, I was completely mesmerized. Soon after, I observed a male Common Redstart breeding in my backyard — pure magic, and the beginning of a lifelong passion. The “bird virus” had taken hold of me.",
+        "At seventeen, I completed the Nature Guide course at CVN and became actively involved with the local Natuurpunt group.",
+        "While birds remained my greatest passion, my interest gradually expanded to nature in all its forms."
+      ],
+      "knoppen": [
+        {
+          "label": "Send a message",
+          "href": "/contact/"
+        }
+      ],
+      "label": "My Story"
+    },
+    {
+      "titel": "Read more?",
+      "tekst": [
+        "In 1996, I traveled to Australia for the first time, spending three and a half months immersed in its wildlife. Oceania quickly became my favorite continent, and birdwatching took me across the globe — from the Pribilof Islands in the Bering Sea to the Pantanal in Brazil, and from New Zealand’s Stewart Island to countless other remote locations. To date, I have observed over 4,800 bird species worldwide.",
+        "Belgium, however, continues to fascinate me deeply. In 2001, I discovered a Moltoni’s Warbler (<em>Curruca subalpina</em>) in Knokke-Heist — the first record for Belgium.",
+        "After 24 years in the event sector, I founded ANSER and became a freelance ecologist and nature guide.",
+        "Today, I work with organizations such as Zwin Nature Park and STARLING Reizen, while increasingly focusing on ecological research involving birds, bats, insects, and more."
+      ],
+      "knoppen": [
+        {
+          "label": "Inquiry",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "natuur-en-vogelgids": [
+    {
+      "titel": "Nature and Birds guide",
+      "tekst": [
+        "Sharing my passion for nature is what I love most. That’s why I regularly guide individuals, families, and groups on tailor-made nature excursions. Visiting Belgium or the Netherlands and hoping for a day (or more) of birdwatching? Tell me what you’re looking for — I can design a personalized itinerary that exceeds expectations."
+      ],
+      "knoppen": [
+        {
+          "label": "Possibilities",
+          "href": "#inspiratie"
+        },
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Guide in Belgium",
+      "tekst": [
+        "Thanks to an extensive network and strong connections, we always stay up to date with the latest observations. This allows us to respond quickly to changes during our activities, increasing the chances of spotting remarkable species."
+      ],
+      "knoppen": [
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Nature and Birds guide"
+    },
+    {
+      "titel": "Guide in The Netherlands",
+      "tekst": [
+        "From the Wadden Islands to Zeeland and Lauwersmeer, the Netherlands offers exceptional birding and nature experiences. We know the best locations throughout the seasons, making it a paradise for birdwatchers and nature lovers alike."
+      ],
+      "knoppen": [
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Nature and Birds guide"
+    },
+    {
+      "titel": "Inspiration & highlights",
+      "tekst": [
+        "Below you will find some examples and ideas to inspire you. Let yourself be guided by the possibilities and discover what nature has in store for you!"
+      ],
+      "knoppen": [
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "voor-bedrijven": [
+    {
+      "titel": "For companies",
+      "tekst": [
+        "Nature-based corporate experiences provide space to slow down, reconnect, and gain fresh perspectives. Every outing is unique — shaped by the landscape, the season, and the group."
+      ],
+      "knoppen": [
+        {
+          "label": "Possibilities",
+          "href": "#mogelijkheden"
+        },
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Waking up in nature",
+      "tekst": [
+        "In the early morning, nature comes to life. We’re going dew walking! It’s a true delight in spring to enjoy the early morning concert of the birds. Everything is still quiet, and the sounds carry far, allowing you to experience nature in a unique and intense way.",
+        "After this refreshing dew walk, we can finish the experience with a delicious breakfast."
+      ],
+      "knoppen": [
+        {
+          "label": "Discuss possibilities",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Morning"
+    },
+    {
+      "titel": "Relaxing in nature",
+      "tekst": [
+        "Start the day with a delicious breakfast, then put on your boots and step into nature. The birds are fully active, and in spring and summer insects dance through the air. On a sunny day, rising thermals lift birds of prey high into the sky, where they circle gracefully.",
+        "During this walk, you’ll discover things you’ve never seen before. Delightful encounters with the natural inhabitants around us will stay with you, offering enriching new insights that will continue to inspire you long afterwards."
+      ],
+      "knoppen": [
+        {
+          "label": "Discuss possibilities",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Morning - Midday"
+    },
+    {
+      "titel": "Nature falls asleep and awakens!",
+      "tekst": [
+        "After a delicious dinner, we take a relaxing evening walk to burn off the calories from the tasty meal. An evening walk is always magical: as nature gently falls asleep, nightlife begins to awaken.",
+        "The transition from evening to night offers a unique experience. We’re no longer used to being outside in nature after dark, but you’ll be amazed at how much there is to discover. Let yourself be surprised by the sounds, movements, and atmosphere of nature in the dark."
+      ],
+      "knoppen": [
+        {
+          "label": "Discuss possibilities",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Evening"
+    },
+    {
+      "titel": "Our signature experiences",
+      "tekst": [
+        "Below you can find some examples of possible excursions."
+      ],
+      "knoppen": [
+        {
+          "label": "Contact me",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "ecologisch-onderzoek-en-advies": [
+    {
+      "titel": "Ecological research & advice",
+      "tekst": [
+        "With years of experience and knowledge of the nature around us, we aim to assist governments and research agencies in the study and development of projects."
+      ],
+      "knoppen": []
+    },
+    {
+      "titel": "Birds",
+      "tekst": [
+        "One of our specialties is conducting breeding bird surveys and bird monitoring; mapping which bird species are present in a particular area. In addition, we carry out expert counts of wintering and migratory birds, for example as part of research related to the placement of wind turbines."
+      ],
+      "knoppen": [
+        {
+          "label": "Interested?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Bats: indispensable and fascinating",
+      "tekst": [
+        "Bats are often overlooked and underappreciated, yet they play a crucial role in our natural environment. Studying these remarkable animals requires a specialized approach. We use advanced recording equipment and conduct acoustic research to map the bat species present and their spatial use at specific locations.",
+        "In addition, we provide expert advice and support for making buildings, basements, and other structures bat-friendly. In this way, we contribute to the conservation and protection of these essential creatures."
+      ],
+      "knoppen": [
+        {
+          "label": "Interested?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "The fascinating world of insects",
+      "tekst": [
+        "The insect world is incredibly rich and diverse. We provide essential support for targeted research into the presence of various insect groups, such as butterflies, moths, wild bees, dragonflies, ground beetles, spiders, and more.",
+        "To monitor and study these species, we apply a variety of specialized methods, tailored to the expected species and the research objectives. Our approach provides valuable insights into their occurrence and ecology. By analyzing these ecological relationships, we gain a clearer understanding of the ecosystem as a whole. This knowledge is essential for developing targeted management strategies and conservation goals."
+      ],
+      "knoppen": [
+        {
+          "label": "Interested?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Aquatic Ecology: Insights into Water Quality",
+      "tekst": [
+        "Water quality can be assessed biologically using the <strong>Multimetric Macroinvertebrate Index Flanders (MMIF)</strong>. We carry out the necessary sampling and identify the different groups and species to gain a detailed understanding of water quality.",
+        "Our approach provides a scientific basis for monitoring and improving aquatic ecosystems."
+      ],
+      "knoppen": [
+        {
+          "label": "Interested?",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "titel": "Contact",
+      "tekst": [
+        "Curious about what we can offer you? Get in touch — we’ll happily give you the right anser!"
+      ],
+      "knoppen": []
+    },
+    {
+      "titel": "Want to know more?",
+      "tekst": [
+        "Do you have a question or would you like more information? Feel free to leave a message, and we will get back to you as soon as possible."
+      ],
+      "knoppen": []
+    }
+  ],
+  "uitstappen": [
+    {
+      "titel": "Possibilities and inspiration",
+      "tekst": [
+        "Looking for a specific activity — or simply browsing for ideas? Explore any of the featured excursions or contact me directly to create a mutually tailor-made experience."
+      ],
+      "knoppen": [
+        {
+          "label": "Bird guide",
+          "href": "/natuur-en-vogelgids/"
+        },
+        {
+          "label": "For companies",
+          "href": "/voor-bedrijven/"
+        }
+      ]
+    },
+    {
+      "titel": "Inspiration for your next trip",
+      "tekst": [
+        "The most beautiful spots in the Belgian Ardennes, the Dutch Wadden Sea, or perhaps the Belgian coast? Discover the different possibilities and get inspired!"
+      ],
+      "knoppen": [
+        {
+          "label": "Send a message",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Inspiration for your company outing",
+      "tekst": [
+        "Go for an original company outing! Take a look at the available options or contact me to discuss your specific wishes."
+      ],
+      "knoppen": [
+        {
+          "label": "Inquire about possibilities",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ]
+}

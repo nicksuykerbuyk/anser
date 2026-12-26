@@ -1,0 +1,53 @@
+{
+  "volgorde": 5,
+  "soort": "natuur",
+  "foto": "hoge-venen-groep",
+  "blokfotos": [
+    "vuurgoudhaan",
+    "spotlighten"
+  ],
+  "nl": {
+    "titel": "Hoge Venen: Altijd een Wauw-ervaring!",
+    "label": "Hoge Venen",
+    "intro": [
+      "De Hoge Venen voelen steeds een beetje aan als buitenland, maar gewoon in België. Dit unieke landschap is zo anders dan de rest van het land dat een dagje eigenlijk niet volstaat – hier kun je dagenlang ontdekken en genieten."
+    ],
+    "blokken": [
+      {
+        "titel": "Vogelspotten",
+        "tekst": [
+          "Voor vogelliefhebbers is dit een waar paradijs. Sommige soorten die hier voorkomen, zijn zeldzaam naar Belgische normen. Je maakt een goede kans om de Klapekster, Glanskop en Taigaboomkruiper te spotten, maar ook de Oehoe, Waterspreeuw, Notenkraker en zelfs de twee ‘heilige gralen’ van België: de Dwerguil en de Ruigpootuil."
+        ]
+      },
+      {
+        "titel": "Spotlighten",
+        "tekst": [
+          "Daarnaast is de regio perfect voor een avondje ‘spotlighten’ op zoek naar wilde dieren. Met wat geluk kom je een Vos of Das tegen, en misschien zelfs een Wilde Kat of een Wolf!"
+        ]
+      }
+    ],
+    "kort": "De Hoge Venen voelen steeds een beetje aan als buitenland, maar gewoon…"
+  },
+  "en": {
+    "titel": "High Fens — A Constant “Wow” Experience",
+    "label": "High Fens",
+    "intro": [
+      "The High Fens feel like a foreign country — yet they are right here in Belgium. This unique landscape deserves multiple days of exploration."
+    ],
+    "blokken": [
+      {
+        "titel": "Bird watching",
+        "tekst": [
+          "Birders may encounter rare species by Belgian standards, including Great Grey Shrike, Dipper, Nutcracker, Eurasian Eagle-Owl, and even the country’s two “holy grails”: Pygmy Owl and Boreal Owl."
+        ]
+      },
+      {
+        "titel": "Spotlighting",
+        "tekst": [
+          "Evening wildlife spotting can reveal foxes, badgers, wildcats — and occasionally even wolves."
+        ]
+      }
+    ],
+    "kort": "The High Fens always feel a bit like being abroad, yet simply…"
+  }
+}

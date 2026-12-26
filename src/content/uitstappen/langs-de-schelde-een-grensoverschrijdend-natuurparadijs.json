@@ -1,0 +1,40 @@
+{
+  "volgorde": 3,
+  "soort": "natuur",
+  "foto": "doelpolder",
+  "blokfotos": [
+    "schelde-groot-buitenschoor"
+  ],
+  "nl": {
+    "titel": "Langs de Schelde: een grensoverschrijdend natuurparadijs",
+    "label": "De Schelde",
+    "intro": [
+      "Langs de Schelde liggen talloze prachtige natuur- en vogelgebieden, zowel in België als in Nederland. Een voorbeeld is het Verdronken Land van Saeftinghe, een uniek gebied net over de grens."
+    ],
+    "blokken": [
+      {
+        "titel": "De Schelde",
+        "tekst": [
+          "In de zomer tref je hier rietbewonende vogels zoals het woudaapje, de lepelaar en de bruine kiekendief. In de winter verandert het landschap in een toevluchtsoord voor talloze overwinterende ganzensoorten. Met wat geluk zie je ook een jagende velduil of blauwe kiekendief. Deze regio is een waar paradijs voor vogelliefhebbers, ongeacht het seizoen."
+        ]
+      }
+    ],
+    "kort": "Langs de Schelde liggen talloze prachtige natuur- en vogelgebieden, zowel in België…"
+  },
+  "en": {
+    "titel": "Along the Scheldt — A Cross-Border Nature Paradise",
+    "label": "The Scheldt",
+    "intro": [
+      "Stretching across Belgium and the Netherlands, the Scheldt estuary hosts extraordinary wetlands such as Saeftinghe."
+    ],
+    "blokken": [
+      {
+        "titel": "The Scheldt",
+        "tekst": [
+          "Summer brings reed-dwelling birds like Little Bittern and Spoonbill, while winter attracts vast numbers of geese and hunting raptors."
+        ]
+      }
+    ],
+    "kort": "Along the Scheldt, there are countless beautiful nature and birdwatching areas, both in Belgium…"
+  }
+}

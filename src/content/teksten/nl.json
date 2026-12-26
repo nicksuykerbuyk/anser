@@ -1,0 +1,377 @@
+{
+  "home": [
+    {
+      "titel": "Tom Goossens: Natuur- en vogelgids",
+      "tekst": [
+        "Onder begeleiding een stapje in de natuur zetten is een wereld laten opengaan. Je gaat versteld staan van wat er rondom ons te beleven valt."
+      ],
+      "knoppen": [
+        {
+          "label": "Bekijk mogelijkheden",
+          "href": "/uitstappen/"
+        },
+        {
+          "label": "Neem contact op",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Tom Goossens",
+      "tekst": [
+        "Na 24 jaar werkzaam geweest te zijn in de Evenementensector werd het vlammetje aangewakkerd om van mijn passie en studie mijn beroep te maken."
+      ],
+      "knoppen": [
+        {
+          "label": "Meer over Tom",
+          "href": "/over-mij/"
+        }
+      ],
+      "label": "Wie is anser?"
+    },
+    {
+      "titel": "Er zijn véél mogelijkheden",
+      "tekst": [
+        "Laat me uw wensen weten en dan kunnen we bekijken hoe we die zo goed mogelijk kunnen invullen."
+      ],
+      "knoppen": [
+        {
+          "label": "Inspiratie nodig?",
+          "href": "/uitstappen/"
+        }
+      ]
+    },
+    {
+      "titel": "Natuur- en vogelgids",
+      "tekst": [
+        "Heb je plannen om met je familie of vriendengroep vogels te spotten? Of wil je een specifiek gebied verkennen? Huur mij in als privégids en maak van je vogelavontuur een unieke ervaring."
+      ],
+      "knoppen": [
+        {
+          "label": "Meer lezen",
+          "href": "/natuur-en-vogelgids/"
+        }
+      ],
+      "label": "Vogelgids België"
+    },
+    {
+      "titel": "Bedrijfsuitstap in de natuur",
+      "tekst": [
+        "Een ontspannen bedrijfsuitje met werknemers, collega’s, klanten of leveranciers in de natuur biedt een ideale mix van inspiratie, rust en verbinding. De natuur heeft altijd iets bijzonders te bieden!"
+      ],
+      "knoppen": [
+        {
+          "label": "Meer lezen",
+          "href": "/voor-bedrijven/"
+        }
+      ],
+      "label": "Voor bedrijven"
+    },
+    {
+      "titel": "Advies & Onderzoek",
+      "tekst": [
+        "Met jarenlange ervaring en diepgaande kennis van de natuur om ons heen ondersteunen we overheden en onderzoeksbureaus bij het onderzoeken en ontwikkelen van diverse projecten."
+      ],
+      "knoppen": [
+        {
+          "label": "Advies & Onderzoek",
+          "href": "/ecologisch-onderzoek-en-advies/"
+        }
+      ]
+    }
+  ],
+  "over-mij": [
+    {
+      "titel": "Over mij",
+      "tekst": [
+        "Op mijn zesde zag ik voor het eerst een kuifmees, en dat ene moment veranderde alles. Vanaf dan waren vogels niet zomaar een interesse, maar een essentieel en onvervangbaar deel van mijn leven. Ze inspireerden me om de natuur te verkennen, te begrijpen en mijn passie te delen met anderen."
+      ],
+      "knoppen": [
+        {
+          "label": "Bekijk mogelijkheden",
+          "href": "/uitstappen/"
+        },
+        {
+          "label": "Contact opnemen",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Hoe de natuur mijn leven vormde",
+      "tekst": [
+        "Als kleine jongen van zes was ik gefascineerd door de maan en de sterren. Mijn vader gaf me toen een verrekijker, maar al snel bleek dat die niet echt geschikt was hiervoor. In plaats daarvan richtte ik de verrekijker op de vogels in onze tuin. Het moment waarop een kuifmees in mijn vizier verscheen, was onvergetelijk: mijn mond viel open van verwondering. Niet veel later, in het voorjaar, zag ik een mannetje gekraagde roodstaart – een soort die toen nog gewoon in onze Kempentuin broedde. Dat moment was pure magie en het begin van mijn passie voor vogels. Het ‘vogelvirus’ had me te pakken.",
+        "Op mijn zeventiende volgde ik de cursus Natuurgids bij het toenmalige CVN en behaalde ik mijn diploma. Sindsdien ben ik actief als bestuurslid van de plaatselijke Natuurpunt-afdeling, destijds nog Belgische Natuur- en Vogelreservaten VZW.",
+        "Hoewel vogels altijd mijn grootste passie bleven, groeide mijn interesse voor alles wat met natuur te maken heeft, zowel dichtbij als ver weg."
+      ],
+      "knoppen": [
+        {
+          "label": "Berichtje sturen",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Mijn verhaal"
+    },
+    {
+      "titel": "Verder lezen?",
+      "tekst": [
+        "In 1996 maakte ik mijn eerste grote reis en verbleef 3,5 maand in Australië. Sindsdien ben ik nog twee keer teruggekeerd, en is Oceanië mijn favoriete continent geworden. Vanaf dat moment reisde ik de wereld rond om vogels te observeren. Van kamperen in een tentje op St. Paul, één van de Pribilof-eilanden in de Beringzee, tot rijden over de gammele bruggetjes van de Transpantaneira Highway in de Pantanal, Brazilië, en een boottocht om zeevogels te bestuderen vanaf Stewart Island in Nieuw-Zeeland. Inmiddels heb ik meer dan 4700 vogelsoorten waargenomen.",
+        "Maar ook de natuur in België blijft me fascineren. In 2001 ontdekte ik een Moltoni’s baardgrasmus (<em>Curruca subalpina</em>) in Knokke-Heist, een nieuwe vogelsoort voor België.",
+        "Na een carrière van 24 jaar in de evenementensector besloot ik het roer om te gooien. Ik startte ANSER en werd zelfstandig ecoloog en natuurgids.",
+        "Vandaag werk ik onder andere voor het Zwin Natuur Park en Starling Reizen. Daarnaast doe ik steeds meer ecologisch onderzoek naar vogels, vleermuizen, insecten enz."
+      ],
+      "knoppen": [
+        {
+          "label": "Aanvraag",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "natuur-en-vogelgids": [
+    {
+      "titel": "Natuur- en vogelgids",
+      "tekst": [
+        "Eén van de dingen die ik het allerliefst doe, is mijn passie voor natuur delen met anderen. Daarom word ik vaak gevraagd om mensen te begeleiden tijdens hun natuuruitstappen. Ben je van plan om naar België en/of Nederland te reizen en wil je graag een dag vogels kijken? Dan help ik je graag verder! Laat me weten wat je precies zoekt, en samen stellen we een actieplan op om jouw uitstap onvergetelijk te maken."
+      ],
+      "knoppen": [
+        {
+          "label": "Bekijk mogelijkheden",
+          "href": "#inspiratie"
+        },
+        {
+          "label": "Aanvraag indienen",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Gids in België",
+      "tekst": [
+        "Tom kent alle goede plekken en weet precies welke soorten waar te vinden zijn. Dankzij een uitgebreid netwerk en sterke connecties blijven we altijd op de hoogte van actuele waarnemingen. Tijdens onze activiteiten kunnen we hierdoor flexibel inspelen op veranderingen, zodat we de kans vergroten om bijzondere soorten te spotten."
+      ],
+      "knoppen": [
+        {
+          "label": "Contact opnemen",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Natuur- en vogelgids"
+    },
+    {
+      "titel": "Gids in Nederland",
+      "tekst": [
+        "Ook in Nederland kennen we de weg en weten we precies welke soorten wanneer en waar te vinden zijn. Het land biedt een schat aan prachtige natuur- en vogelgebieden, zoals de Waddeneilanden, Zeeland en het Lauwersmeer. Deze unieke locaties maken Nederland tot een paradijs voor natuurliefhebbers en vogelaars."
+      ],
+      "knoppen": [
+        {
+          "label": "Contact opnemen",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Natuur- en vogelgids"
+    },
+    {
+      "titel": "Ideeën & voorbeelden",
+      "tekst": [
+        "Hieronder vind je enkele voorbeelden en ideeën om inspiratie op te doen. Laat je meenemen door de mogelijkheden en ontdek wat de natuur voor jou in petto heeft!"
+      ],
+      "knoppen": [
+        {
+          "label": "Contact opnemen",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "voor-bedrijven": [
+    {
+      "titel": "Voor bedrijven",
+      "tekst": [
+        "Een ontspannen bedrijfsuitje in de natuur met werknemers, collega’s, klanten of leveranciers biedt een perfecte gelegenheid om inspiratie op te doen, tot rust te komen en nieuwe raakvlakken te ontdekken. De natuur heeft altijd iets bijzonders te bieden en maakt elke uitstap uniek."
+      ],
+      "knoppen": [
+        {
+          "label": "Bekijk mogelijkheden",
+          "href": "#mogelijkheden"
+        },
+        {
+          "label": "Aanvraag indienen",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Ontwaken in de natuur",
+      "tekst": [
+        "In de vroege ochtend komt de natuur tot leven. We gaan dauwtrappen! Het is een waar genot om in het voorjaar te genieten van het vroege ochtendconcert van de vogels. Alles is nog stil, en de geluiden dragen ver, waardoor je de natuur op een unieke en intense manier beleeft.",
+        "Na deze verkwikkende dauwtrip kunnen we de ervaring afsluiten met een heerlijk ontbijtje."
+      ],
+      "knoppen": [
+        {
+          "label": "Bespreek mogelijkheden",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Ochtend"
+    },
+    {
+      "titel": "Tot rust komen in de natuur",
+      "tekst": [
+        "Begin de dag met een heerlijk ontbijt, trek daarna je laarzen aan en zet een stap in de natuur. De vogels zijn volop actief, en in het voorjaar en de zomer dansen insecten door de lucht. Op een zonnige dag zorgt de opkomende thermiek voor cirkelende roofvogels hoog in de lucht.",
+        "Tijdens deze tocht ontdek je dingen die je nooit eerder hebt gezien. Leuke ontmoetingen met de bewoners van de natuur rondom ons blijven je bij en bieden verrijkende, nieuwe inzichten die je nog lang zullen inspireren."
+      ],
+      "knoppen": [
+        {
+          "label": "Bespreek mogelijkheden",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Voormiddag - middag"
+    },
+    {
+      "titel": "De natuur valt in slaap en ontwaakt!",
+      "tekst": [
+        "Na een heerlijk diner maken we een ontspannen avondwandeling om de calorietjes van het lekkere eten te verbranden. Een avondwandeling is altijd magisch: terwijl de natuur zachtjes in slaap valt, ontwaakt het nachtleven.",
+        "De overgang van avond naar nacht biedt een unieke ervaring. We zijn het niet meer gewend om ’s avonds buiten in de natuur te zijn, maar je zult versteld staan van wat er allemaal te beleven valt. Laat je verrassen door de geluiden, bewegingen en sfeer van de natuur in het donker."
+      ],
+      "knoppen": [
+        {
+          "label": "Bespreek mogelijkheden",
+          "href": "/contact/"
+        }
+      ],
+      "label": "Avond"
+    },
+    {
+      "titel": "Onze toppers!",
+      "tekst": [
+        "Hieronder kan je enkele voorbeelden vinden van mogelijke uitstapjes"
+      ],
+      "knoppen": [
+        {
+          "label": "Contact opnemen",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "ecologisch-onderzoek-en-advies": [
+    {
+      "titel": "Ecologisch onderzoek & advies",
+      "tekst": [
+        "Met jarenlange opgedane kennis van de natuur rondom ons proberen we overheden en onderzoeksbureaus bij te staan bij onderzoek en ontwikkeling van projecten."
+      ],
+      "knoppen": []
+    },
+    {
+      "titel": "Vogels",
+      "tekst": [
+        "Een van onze specialisaties is het uitvoeren van broedvogelinventarisaties en vogelmonitoring om in kaart te brengen welke vogelsoorten in een bepaald gebied voorkomen. Daarnaast voeren we deskundige tellingen uit van wintervogels en trekvogels, bijvoorbeeld in het kader van onderzoek bij de ontwikkeling van windturbines."
+      ],
+      "knoppen": [
+        {
+          "label": "Interesse?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Vleermuizen: onmisbaar en fascinerend",
+      "tekst": [
+        "Vleermuizen zijn vaak onderbelicht en onbemind, maar ze spelen een cruciale rol in onze natuur. Het onderzoek naar deze bijzondere dieren vereist een specialistische aanpak. Wij gebruiken geavanceerde opnameapparatuur en voeren akoestisch onderzoek uit om de aanwezige vleermuissoorten en hun ruimtegebruik op specifieke locaties in kaart te brengen.",
+        "Daarnaast bieden wij deskundig advies en ondersteuning bij het vleermuisvriendelijk inrichten van gebouwen, kelders en andere structuren. Zo dragen we bij aan het behoud en de bescherming van deze essentiële dieren."
+      ],
+      "knoppen": [
+        {
+          "label": "Interesse?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "De fascinerende wereld van insecten",
+      "tekst": [
+        "De insectenwereld is ongelooflijk rijk en divers. Wij bieden ondersteuning bij specifiek onderzoek naar het voorkomen van verschillende insectengroepen, zoals dag- en nachtvlinders, wilde bijen, libellen, loopkevers, spinnen, en meer.",
+        "Voor het monitoren en bestuderen van deze soorten passen we diverse gespecialiseerde methoden toe, afgestemd op bepaalde te verwachten soorten en het onderzoeksdoel. Onze aanpak levert waardevolle inzichten op in het voorkomen en de ecologie van specifieke soorten. Door deze ecologische verbanden te analyseren, krijgen we een beter beeld van het ecosysteem als geheel. Dit inzicht is essentieel voor het formuleren van gerichte beheerstrategieën en natuurbeschermingsdoelstellingen."
+      ],
+      "knoppen": [
+        {
+          "label": "Interesse?",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Onderwaterleven: inzicht in waterkwaliteit",
+      "tekst": [
+        "De kwaliteit van water kan op een biologische manier worden beoordeeld met behulp van de <strong>Multimetrische Macro-invertebratenindex Vlaanderen (MMIF)</strong>. Wij voeren de benodigde staalnames uit en determineren de verschillende soortgroepen en soorten om een gedetailleerd beeld te krijgen van de waterkwaliteit.",
+        "Onze aanpak biedt een wetenschappelijk onderbouwde basis voor het monitoren en verbeteren van aquatische ecosystemen."
+      ],
+      "knoppen": [
+        {
+          "label": "Interesse?",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ],
+  "contact": [
+    {
+      "titel": "Contact",
+      "tekst": [
+        "Benieuwd naar wat we voor jou kunnen betekenen? Neem gerust contact met ons op, en we werken graag een voorstel uit dat volledig aansluit bij jouw wensen en behoeften."
+      ],
+      "knoppen": []
+    },
+    {
+      "titel": "Meer weten?",
+      "tekst": [
+        "Heb je een vraag of wil je graag meer informatie? Laat gerust een berichtje achter, en wij nemen zo snel mogelijk contact met je op."
+      ],
+      "knoppen": []
+    }
+  ],
+  "uitstappen": [
+    {
+      "titel": "Mogelijkheden en inspiratie",
+      "tekst": [
+        "Ben je actief op zoek naar een activiteit of ben je gewoon benieuwd naar de mogelijkheden? Neem dan een kijkje tussen alle uitstappen die ik heb uitgelicht. Ik werk steeds op maat, dus contacteer me gerust om samen je idee uit te werken!"
+      ],
+      "knoppen": [
+        {
+          "label": "Vogelgids",
+          "href": "/natuur-en-vogelgids/"
+        },
+        {
+          "label": "Voor bedrijven",
+          "href": "/voor-bedrijven/"
+        }
+      ]
+    },
+    {
+      "titel": "Inspiratie voor uw volgende tocht",
+      "tekst": [
+        "De mooiste plekjes van de Belgische Ardennen, de Nederlandse Waddenzee of toch liever de Belgische kust? Ontdek de verschillende mogelijkheden en laat je inspireren!"
+      ],
+      "knoppen": [
+        {
+          "label": "Stuur een bericht",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "titel": "Inspiratie voor uw bedrijfsuitje",
+      "tekst": [
+        "Ga voor een originele bedrijfsuitstap! Neem een kijkje tussen de mogelijkheden of contacteer me om jouw wensen uit te werken."
+      ],
+      "knoppen": [
+        {
+          "label": "Vraag naar mogelijkheden",
+          "href": "/contact/"
+        }
+      ]
+    }
+  ]
+}

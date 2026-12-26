@@ -1,0 +1,63 @@
+{
+  "volgorde": 8,
+  "soort": "bedrijf",
+  "foto": "zwin-vlakte",
+  "blokfotos": [
+    "zwin-duinen-ochtend",
+    "lamsoor-zonsondergang"
+  ],
+  "nl": {
+    "titel": "Uitwaaien in het Zwin",
+    "label": "Ganse jaar",
+    "intro": [
+      "Het Zwin biedt een unieke kans om één van de oudste en meest bijzondere Vlaamse landschappen te ontdekken. Tijdens deze verkwikkende wandeling genieten we van de frisse zeelucht, de rijke geschiedenis van het gebied, en de unieke planten- en vogelsoorten die je bijna nergens anders in Vlaanderen tegenkomt."
+    ],
+    "blokken": [
+      {
+        "titel": "Programma",
+        "tekst": [
+          "<strong>Samenkomst | 09:45 uur</strong><br/> We verzamelen op de parking van het Zwin Natuurpark, waar je kennismaakt met de gids die je zal begeleiden tijdens deze tocht.",
+          "<strong>Wandeling | 10:00 uur – 12:30 uur</strong><br/> Tijdens de wandeling laten we ons meevoeren door de dynamische natuur van het Zwin. Hier vinden we zeldzame flora en fauna, en ervaren we de magie van dit historische kustlandschap. Dit is de perfecte gelegenheid om uit te waaien en helemaal op te laden.",
+          "<strong>Afsluiter | 12:30 uur – 14:00 uur</strong><br/> Na de wandeling genieten we van een smakelijke lunch in bistro ‘The Shelter’, gelegen naast het Zwin Natuurpark. Een ideale afsluiting van een verfrissende ochtend in de natuur."
+        ]
+      },
+      {
+        "titel": "Belangrijk",
+        "tekst": [],
+        "lijst": [
+          "<strong>Schoeisel:</strong> Het Zwin is een dynamisch gebied met natte en soms drassige stukken. Draag daarom stevige, hoge, en bij voorkeur waterdichte wandelschoenen of laarzen.",
+          "<strong>Kleding: </strong>Pas je kleding aan op het weer. Hou er rekening mee dat er aan zee meer wind kan zijn en alles wat kouder aanvoelt.",
+          "<strong>Verrekijker:</strong> Als je een verrekijker hebt, is dit het perfecte moment om hem mee te nemen. Heb je er geen? Geen probleem – verrekijkers kunnen ter plaatse gehuurd worden."
+        ]
+      }
+    ],
+    "kort": "Het Zwin biedt een unieke kans om één van de oudste en…"
+  },
+  "en": {
+    "titel": "Wind Down at the Zwin",
+    "label": "Year-Round",
+    "intro": [
+      "An invigorating coastal walk through one of Flanders’ most iconic landscapes, followed by a tasty lunch."
+    ],
+    "blokken": [
+      {
+        "titel": "Schedule",
+        "tekst": [
+          "<strong>Gathering | 09:45 h</strong><br/> We meet at the parking lot of the Zwin Nature Park, where you will be introduced to the guide who will accompany you on this tour.",
+          "<strong>Walk | 10:00 h – 12:30 h</strong><br/> During the walk, we let ourselves be carried along by the dynamic nature of the Zwin. Here, we encounter rare flora and fauna and experience the magic of this historic coastal landscape. It’s the perfect opportunity to get some fresh air and fully recharge.",
+          "<strong>Closing segment | 12:30 h – 14:00 h</strong><br/> After the walk, we enjoy a delicious lunch at the bistro ‘The Shelter’, located next to the Zwin Nature Park. A perfect way to wrap up a refreshing morning in nature."
+        ]
+      },
+      {
+        "titel": "Important",
+        "tekst": [],
+        "lijst": [
+          "<strong>Shoes:</strong> The Zwin is a dynamic area with wet and sometimes marshy sections. For this reason, wear sturdy, high, and preferably waterproof hiking shoes or boots.",
+          "<strong>Clothes: </strong>Adjust your clothing according to the weather. Keep in mind that it can be windier by the sea, making everything feel colder.",
+          "<strong>Binoculars:</strong> If you have a pair of binoculars, this is the perfect time to bring them. Don’t have one? No problem – binoculars can be rented on site."
+        ]
+      }
+    ],
+    "kort": "The Zwin offers a unique opportunity to experience one of the oldest and…"
+  }
+}

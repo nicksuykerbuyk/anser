@@ -1,0 +1,29 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { teksten, omschrijving, taalPaden } from '../../lib/teksten';
+import type { Lang } from '../../i18n';
+import Hero from '../../components/Hero.astro';
+import Duo from '../../components/Duo.astro';
+import Knoppen from '../../components/Knoppen.astro';
+
+export const getStaticPaths = taalPaden;
+const { lang } = Astro.props as { lang: Lang };
+const [hero, verhaal, verder] = teksten('over-mij', lang);
+---
+
+<BaseLayout title={hero.titel} description={omschrijving(hero.tekst[0])} lang={lang}>
+  <Hero blok={hero} beeld="meeuwen-mist" lang={lang} />
+  <section class="section"><div class="container"><Duo blok={verhaal} fotos={['kuifmees']} lang={lang} ratio="1.54" /></div></section>
+  <section class="section verder">
+    <div class="container stack">
+      <h2>{verder.titel}</h2>
+      <div class="prose">{verder.tekst.map((t) => <p set:html={t} />)}</div>
+      <Knoppen knoppen={verder.knoppen} lang={lang} />
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .verder { padding-top: 0; }
+  .verder h2 { font-size: var(--text-xxl); }
+</style>

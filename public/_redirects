@@ -1,5 +1,19 @@
-# Doorverwijzingen (301) van oude URL's naar nieuwe, vooral bij een overzet van WordPress.
-# Eén regel per URL: /oude-url /nieuwe-url 301
-# Voorbeelden:
-# /diensten/schilderwerken-binnen/ /schilderwerken/ 301
-# /contact-2/ /#contact 301
+# Doorverwijzingen (301) van oude URL's van de WordPress-site.
+/home/ / 301
+/en/home/ /en/ 301
+/services/ /natuur-en-vogelgids/ 301
+/en/services/ /en/natuur-en-vogelgids/ 301
+/Uitstappen/ /uitstappen/ 301
+/en/Uitstappen/ /en/uitstappen/ 301
+/uitstap/ /uitstappen/ 301
+/en/uitstap/ /en/uitstappen/ 301
+/cookiebeleid/ /privacy/ 301
+/en/cookiebeleid/ /en/privacy/ 301
+/wp-content/uploads/Privacybeleid-Privacy-Policy.pdf /privacy/ 301
+/wp-content/uploads/Cookiebeleid-Cookie-Policy.pdf /privacy/ 301
+/feed/ / 301
+/comments/feed/ / 301
+/category/* / 301
+/author/* / 301
+/wp-sitemap.xml /sitemap-index.xml 301
+/sitemap.xml /sitemap-index.xml 301

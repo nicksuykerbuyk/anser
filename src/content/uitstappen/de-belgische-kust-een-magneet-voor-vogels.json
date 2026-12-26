@@ -1,0 +1,53 @@
+{
+  "volgorde": 6,
+  "soort": "natuur",
+  "foto": "pier-blankenberge",
+  "blokfotos": [
+    "lepelaars",
+    "meeuwen-mist"
+  ],
+  "nl": {
+    "titel": "De Belgische kust: een magneet voor vogels",
+    "label": "Belgische kust",
+    "intro": [
+      "Ondanks de bebouwing blijft de Belgische kust een enorme aantrekkingskracht uitoefenen op vogels. Vooral in het voor- en najaar worden in de omgeving van Zeebrugge veel zeldzame soorten waargenomen."
+    ],
+    "blokken": [
+      {
+        "titel": "Het Zwin",
+        "tekst": [
+          "Het Zwin, het oudste erkende natuurreservaat van België, is een van de laatste stukjes originele Belgische kustlijn. Met zijn rijke geschiedenis en diverse natuur is er altijd iets nieuws te ontdekken. Het gebied biedt een verscheidenheid aan biotopen en is een uitstekende plek voor steltlopers. In de winter tref je hier typische overwinteraars zoals oeverpiepers, ganzen en steltlopers, maar ook soorten als de velduil, blauwe kiekendief en nog veel meer."
+        ]
+      },
+      {
+        "titel": "Andere gebieden",
+        "tekst": [
+          "Daarnaast zijn er andere prachtige natuur- en vogelgebieden in de regio, zoals de IJzervallei met de Blankaart als hoogtepunt, de Uitkerkse Polders en de duingebieden aan de Westkust. Deze locaties maken de Belgische kust tot een paradijs voor natuurliefhebbers en vogelaars."
+        ]
+      }
+    ],
+    "kort": "Ondanks de bebouwing blijft de Belgische kust een enorme aantrekkingskracht uitoefenen op…"
+  },
+  "en": {
+    "titel": "The Belgian Coast — A Bird Magnet",
+    "label": "The Belgian coast",
+    "intro": [
+      "Despite urbanization, the Belgian coast remains a major attraction for birds, especially during spring and autumn migration. Areas such as Zeebrugge regularly produce rare sightings."
+    ],
+    "blokken": [
+      {
+        "titel": "The Zwin",
+        "tekst": [
+          "The Zwin, Belgium’s oldest recognized nature reserve, preserves one of the last original coastal landscapes. Its diverse habitats attract waders, geese, owls, and birds of prey year-round."
+        ]
+      },
+      {
+        "titel": "Other areas",
+        "tekst": [
+          "Other highlights include the IJzer Valley, Uitkerkse Polders, and the dune systems of the West Coast — making this region a true birding hotspot."
+        ]
+      }
+    ],
+    "kort": "Despite the development, the Belgian coast continues to exert a strong attraction on…"
+  }
+}

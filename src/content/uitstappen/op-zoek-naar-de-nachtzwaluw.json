@@ -1,0 +1,67 @@
+{
+  "volgorde": 9,
+  "soort": "bedrijf",
+  "foto": "nachtzwaluw",
+  "blokfotos": [
+    "nachtzwaluw-roepend",
+    "nachtzwaluw-nest"
+  ],
+  "nl": {
+    "titel": "Op zoek naar de Nachtzwaluw",
+    "label": "Half mei - half augustus",
+    "intro": [
+      "Vanavond stappen we een wereld binnen die voor velen onbekend is: de schemerige en mysterieuze natuur. Het is een plek waar stilte overheerst, luisteren belangrijker wordt dan kijken, en mysterieuze geluiden onze aandacht trekken. We gaan op zoek naar de Nachtzwaluw, ontdekken waarom dit geen echte zwaluw is, genieten van wat ‘stargazing’, en wie weet wat de nacht ons nog meer brengt. We sluiten de avond af met een hapje en een drankje in de sfeervolle Kempense natuur."
+    ],
+    "blokken": [
+      {
+        "titel": "Programma",
+        "tekst": [
+          "<strong>Samenkomst | 19:30 uur</strong><br/> Na het diner verzamelen we op een afgesproken locatie in de Antwerpse Kempen. Hier maak je kennis met je natuurgids, die ons meeneemt op een bijzondere ontdekkingstocht.",
+          "<strong>Wandeling | 20:30 uur – 22:30 uur</strong><br/> We starten met een rustige wandeling en treden zachtjes het leefgebied van de Nachtzwaluw binnen. In het begin begeleidt de dorpsverlichting ons nog, maar al snel laten we het dorp achter ons en wennen onze ogen aan de avondlijke duisternis. Onderweg ontdekken we het nachtleven van de natuur en luisteren we naar de geluiden die de nacht uniek maken. Wat we zullen horen of zien, blijft een verrassing – zelfs voor de gids!",
+          "<strong>Afsluiter | 22:30 uur – 23:00 uur</strong><br/> Langzaam keren we terug richting het dorp, waar menselijke geluiden weer hoorbaar worden. We ronden de avond af met een drankje en genieten van de gezelligheid in de groep terwijl we napraten over onze ervaringen."
+        ]
+      },
+      {
+        "titel": "Belangrijk",
+        "tekst": [],
+        "lijst": [
+          "<strong>Schoeisel:</strong> Draag stevige schoenen, want we wandelen over oneffen terrein.",
+          "<strong>Kleding:</strong> Stem je kleding af op het weer. Op zomerse avonden in de natuur is het slim om een lichte lange broek en een hemd met lange mouwen te dragen om muggen op afstand te houden.",
+          "<strong>Muggenwerend middel:</strong> Neem dit mee als extra voorzorg.",
+          "<strong>Verrekijker:</strong> Als je een verrekijker hebt, is dit het perfecte moment om hem mee te nemen.",
+          "<strong>Lampje:</strong> Een zaklamp of hoofdlamp kan handig zijn, maar we proberen het gebruik van licht zoveel mogelijk te beperken om de sfeer van de nacht te behouden."
+        ]
+      }
+    ],
+    "kort": "Vanavond stappen we een wereld binnen die voor velen onbekend is: de…"
+  },
+  "en": {
+    "titel": "Nightjar Experience",
+    "label": "Mid-May to Mid-August",
+    "intro": [
+      "Enter the mysterious world of dusk and darkness. We listen more than we look, search for the enigmatic Nightjar, enjoy stargazing, and conclude with drinks in the Kempen countryside."
+    ],
+    "blokken": [
+      {
+        "titel": "Schedule",
+        "tekst": [
+          "<strong>Gathering | 19:30</strong><br/> After dinner, we will meet at an agreed-upon location in the Antwerp Kempen. Here, you will be introduced to your nature guide, who will take us on a special discovery tour.",
+          "<strong>Walk | 20:30 h – 22:30 h</strong><br/> We begin with a gentle walk, slowly entering the habitat of the Nightjar. At first, the village lights still guide us, but soon we leave the village behind and our eyes adjust to the evening darkness. Along the way, we discover the nightlife of nature and listen to the sounds that make the night unique. What we will hear or see remains a surprise—even for the guide!",
+          "<strong>Closing segment | 22:30 h – 23:00 h</strong><br/> Slowly, we make our way back toward the village, where human sounds slowly pick up again. We end the evening with a drink and enjoy the pleasant atmosphere in the group while reflecting on our experiences."
+        ]
+      },
+      {
+        "titel": "Important",
+        "tekst": [],
+        "lijst": [
+          "<strong>Shoes:</strong> Wear sturdy shoes, as we will be walking over uneven terrain.",
+          "<strong>Clothes:</strong> Dress according to the weather. On summer evenings in nature, it’s wise to wear lightweight long pants and a long-sleeved shirt to keep mosquitoes at bay.",
+          "<strong>Insect repellent:</strong> Bring this along as an extra precaution.",
+          "<strong>Binoculars:</strong> If you have binoculars, this is the perfect time to bring them along.",
+          "<strong>Light:</strong> A flashlight or headlamp can be useful, but we try to minimize the use of light to preserve the atmosphere of the night."
+        ]
+      }
+    ],
+    "kort": "Tonight we step into a world that is unfamiliar to many: the…"
+  }
+}

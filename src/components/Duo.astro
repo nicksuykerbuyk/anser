@@ -1,0 +1,56 @@
+---
+/**
+ * Tekst naast één foto of drie foto's.
+ * kader = op een lichte achtergrond (zoals de aanbodblokken op de homepage).
+ */
+import { Picture } from 'astro:assets';
+import DrieFotos from './DrieFotos.astro';
+import Knoppen from './Knoppen.astro';
+import { foto, type FotoNaam } from '../lib/fotos';
+import type { Lang } from '../i18n';
+
+interface Props {
+  blok: { titel: string; label?: string; tekst: string[]; lijst?: string[]; knoppen?: { label: string; href: string }[] };
+  fotos: FotoNaam[];
+  lang: Lang;
+  /** Foto links in plaats van rechts */
+  omgekeerd?: boolean;
+  kader?: boolean;
+  pijl?: boolean;
+  /** Beeldverhouding van een enkele foto */
+  ratio?: string;
+}
+const { blok, fotos, lang, omgekeerd = false, kader = false, pijl = false, ratio = '4 / 3' } = Astro.props;
+---
+
+<div class:list={['duo', { 'duo--om': omgekeerd, 'duo--kader': kader }]}>
+  <div class="duo__tekst">
+    {blok.label && <p class="eyebrow">{blok.label}</p>}
+    <h2 set:html={blok.titel} />
+    {blok.tekst.length > 0 && <div class="prose">{blok.tekst.map((t) => <p set:html={t} />)}</div>}
+    {blok.lijst && <ul>{blok.lijst.map((t) => <li set:html={t} />)}</ul>}
+    {blok.knoppen && <Knoppen knoppen={blok.knoppen} lang={lang} pijl={pijl} />}
+  </div>
+  <div class="duo__beeld">
+    {fotos.length > 1 ? <DrieFotos fotos={fotos} lang={lang} /> : (
+      <Picture src={foto(fotos[0]).src} alt={foto(fotos[0]).alt[lang]} formats={['avif', 'webp']} widths={[480, 800, 1300]} sizes="(max-width: 900px) 92vw, 653px" loading="lazy" style={`aspect-ratio: ${ratio}`} />
+    )}
+  </div>
+</div>
+
+<style>
+  .duo { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-xl) clamp(2rem, 4.2vw, 3.75rem); align-items: center; }
+  .duo--om .duo__beeld { order: -1; }
+  .duo__tekst { display: grid; gap: var(--space-m); align-content: center; }
+  .duo h2 { font-size: var(--text-xxl); }
+  .duo ul { padding-left: 1.25em; display: grid; gap: 0.35em; }
+  .duo__beeld > :global(picture > img) { width: 100%; object-fit: cover; border-radius: var(--radius-m); }
+  .duo--kader { grid-template-columns: 2fr 3fr; gap: var(--space-l) var(--space-m); background: var(--color-tint-soft); border-radius: var(--radius-m); padding: clamp(1.25rem, 3.2vw, 2.8rem); }
+  .duo--kader.duo--om { grid-template-columns: 3fr 2fr; }
+  .duo--kader h2 { font-size: var(--text-xl); }
+  @media (max-width: 900px) {
+    .duo, .duo--kader, .duo--kader.duo--om { grid-template-columns: 1fr; gap: var(--space-l); }
+    .duo--om .duo__beeld { order: 0; }
+    .duo--kader { padding-inline: 0; background: none; }
+  }
+</style>

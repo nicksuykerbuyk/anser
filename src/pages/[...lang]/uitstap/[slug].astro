@@ -1,0 +1,62 @@
+---
+import { Picture } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import Duo from '../../../components/Duo.astro';
+import { foto, type FotoNaam } from '../../../lib/fotos';
+import { omschrijving, taalPaden } from '../../../lib/teksten';
+import { ui, localePath, type Lang } from '../../../i18n';
+
+export async function getStaticPaths() {
+  const uitstappen = await getCollection('uitstappen');
+  return taalPaden().flatMap(({ params, props }) =>
+    uitstappen.map((u) => ({ params: { ...params, slug: u.id }, props: { ...props, data: u.data } })),
+  );
+}
+const { lang, data } = Astro.props;
+const t = data[lang as Lang];
+const { crumbs } = ui[lang as Lang];
+const f = foto(data.foto as FotoNaam);
+---
+
+<BaseLayout title={t.titel} description={omschrijving(t.intro[0])} lang={lang}>
+  <section class="section kop">
+    <div class="container kop__raster">
+      <div class="kop__tekst">
+        <nav aria-label={crumbs.label}>
+          <ol>
+            <li><a href={localePath('/', lang)}>{crumbs.home}</a></li>
+            <li><a href={localePath('/uitstappen/', lang)}>{crumbs.trips}</a></li>
+            <li aria-current="page">{t.titel}</li>
+          </ol>
+        </nav>
+        <p class="eyebrow kop__label">{t.label}</p>
+        <h1>{t.titel}</h1>
+        {t.intro.map((p) => <p set:html={p} />)}
+        <p><a class="btn btn--primary" href={localePath('/contact/', lang)}>Contact</a></p>
+      </div>
+      <Picture src={f.src} alt={f.alt[lang as Lang]} formats={['avif', 'webp']} widths={[480, 800, 1300]} sizes="(max-width: 900px) 92vw, 653px" loading="eager" fetchpriority="high" />
+    </div>
+  </section>
+  {t.blokken.length > 0 && (
+    <section class="section">
+      <div class="container stapel">
+        {t.blokken.map((b, i) => <Duo blok={b} fotos={[data.blokfotos[i] as FotoNaam]} lang={lang} omgekeerd={i % 2 === 0} ratio="1.12" />)}
+      </div>
+    </section>
+  )}
+</BaseLayout>
+
+<style>
+  .kop { background: var(--color-tint); }
+  .kop__raster { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-l) clamp(2rem, 4.2vw, 3.75rem); align-items: center; }
+  .kop__tekst { display: grid; gap: var(--space-m); justify-items: start; }
+  .kop h1 { font-size: var(--text-xxl); }
+  .kop ol { display: flex; flex-wrap: wrap; list-style: none; padding: 0; }
+  .kop li + li::before { content: '/'; padding-inline: 0.55em; color: var(--color-text); }
+  .kop li a { color: inherit; text-decoration: none; }
+  .kop li a:hover, .kop li[aria-current] { color: color-mix(in srgb, var(--color-primary) 80%, black); }
+  .kop__label { background: color-mix(in srgb, var(--color-primary) 14%, var(--color-bg)); padding: 0.75em; border-radius: var(--radius-button); }
+  .kop :global(img) { width: 100%; aspect-ratio: 1.12; object-fit: cover; border-radius: var(--radius-m); }
+  @media (max-width: 900px) { .kop__raster { grid-template-columns: 1fr; } }
+</style>

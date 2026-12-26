@@ -1,0 +1,22 @@
+---
+/** Rij knoppen onder een tekstblok. De eerste is groen, de tweede wit. */
+import { localePath, type Lang } from '../i18n';
+interface Props { knoppen: { label: string; href: string }[]; lang: Lang; pijl?: boolean }
+const { knoppen, lang, pijl = false } = Astro.props;
+const link = (h: string) => (h.startsWith('/') ? localePath(h, lang) : h);
+---
+
+{knoppen.length > 0 && (
+  <p class="knoppen">
+    {knoppen.map((k, i) => (
+      <a class:list={['btn', i === 0 ? 'btn--primary' : 'btn--light']} href={link(k.href)}>
+        {k.label}
+        {pijl && <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6" /></svg>}
+      </a>
+    ))}
+  </p>
+)}
+
+<style>
+  .knoppen { display: flex; flex-wrap: wrap; gap: var(--space-m); }
+</style>
