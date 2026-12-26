@@ -50,7 +50,7 @@ export const site = {
      */
     provider: 'formspark' as 'smtp' | 'brevo' | 'formspark',
     /** Formulier-ID uit Formspark (niet geheim), alleen bij provider 'formspark' */
-    formspark: { formId: '' },
+    formspark: { formId: 'BBkBEKb24' },
     /**
      * Afzender. Bij smtp: het adres van de mailbox zelf (anders faalt SPF/DKIM).
      * Bij brevo: een geverifieerde afzender in Brevo.
