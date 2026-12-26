@@ -66,10 +66,9 @@ export const site = {
       providerName: 'MXroute',
     },
     /**
-     * Turnstile site key (publiek). Dit is de testsleutel van Cloudflare,
-     * die altijd slaagt: vervangen door de echte sleutel per site.
+     * Turnstile site key (publiek), widget 'Anser contactformulier' in Cloudflare.
      */
-    turnstileSiteKey: '1x00000000000000000000AA',
+    turnstileSiteKey: '0x4AAAAAAHDLRmJhw2sHL36v',
   },
 
   /**
