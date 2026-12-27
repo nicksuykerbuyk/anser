@@ -7,8 +7,8 @@ export const site = {
   url: 'https://anser.be',
   /** workers.dev-adres van de Worker; de automatische klikronde test hier zolang de site niet live is */
   previewUrl: 'https://anser.nick-c6f.workers.dev',
-  /** false = proefversie: elke pagina staat op noindex. Bij de livegang op true zetten. */
-  live: false,
+  /** false = proefversie: elke pagina staat op noindex. */
+  live: true,
   name: 'Anser',
   /** Standaard SEO-omschrijving, per pagina te overschrijven */
   description: 'Onder begeleiding een stapje in de natuur zetten is een wereld laten opengaan. Je gaat versteld staan van wat er rondom ons te beleven valt.',
@@ -90,7 +90,7 @@ export const site = {
    */
   privacy: {
     /** Datum van de laatste wijziging (JJJJ-MM-DD) */
-    updated: '2026-12-26',
+    updated: '2026-12-27',
     /** Hoe lang berichten via het formulier bewaard worden. Afstemmen met de klant. */
     retention: 'zolang nodig is om je vraag te behandelen en eventuele opvolging te verzorgen',
     retentionEn: 'for as long as needed to handle your question and any follow-up',
